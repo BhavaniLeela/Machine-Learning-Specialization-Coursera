@@ -1,56 +1,102 @@
-<div align="center">
-
 # Machine Learning Specialization
 
-### DeepLearning.AI × Stanford Online
+## By **Andrew Ng, Stanford University and DeepLearning.AI**
 
-Completed through [Coursera](https://www.coursera.org/specializations/machine-learning-introduction)
+## Offered through [**Coursera**](https://www.coursera.org/specializations/machine-learning-introduction)
 
-<br>
+## My Specialization Certificate
 
-<img src="assets/Machine-Learning-Specialization-Certificate.png" 
-     alt="Machine Learning Specialization Certificate" 
-     width="850">
-
-</div>
+[View my Machine Learning Specialization Certificate](./Machine%20Learning.pdf)
 
 ---
 
-## About the Specialization
+## WHAT YOU WILL LEARN
 
-The Machine Learning Specialization is a comprehensive foundation in modern machine learning, created by DeepLearning.AI and Stanford Online and taught by Andrew Ng.
+- Build machine learning models in Python using NumPy and scikit-learn.
+- Build and train supervised learning models for regression and classification.
+- Implement linear regression and logistic regression.
+- Build and train neural networks using TensorFlow.
+- Perform multiclass classification using softmax.
+- Build and use decision trees, random forests and boosted trees.
+- Apply best practices for model evaluation and error analysis.
+- Diagnose and improve high bias and high variance problems.
+- Apply unsupervised learning techniques such as clustering and anomaly detection.
+- Build recommender systems using collaborative filtering and content-based filtering.
+- Understand the fundamentals of reinforcement learning and deep Q-learning.
 
-This specialization provided both theoretical understanding and practical experience in building, training, evaluating, and improving machine learning models using Python and industry-relevant tools.
+---
 
-## Courses Completed
+## About this Specialization
 
-### 1. Supervised Machine Learning: Regression and Classification
+The Machine Learning Specialization is a foundational program created by DeepLearning.AI and Stanford Online.
 
-- Linear and multiple linear regression
-- Logistic regression
+It provides a practical introduction to modern machine learning and covers supervised learning, neural networks, decision trees, unsupervised learning, recommender systems and reinforcement learning.
+
+Through this specialization, I developed a strong foundation in machine learning concepts and gained hands-on experience implementing algorithms using Python and popular machine learning libraries.
+
+---
+
+## Applied Learning Project
+
+By completing this specialization, I gained practical experience in:
+
+- Building machine learning models using Python.
+- Preparing and analyzing datasets.
+- Training regression and classification models.
+- Building neural networks with TensorFlow and Keras.
+- Applying regularization to reduce overfitting.
+- Evaluating models using training, cross-validation and test sets.
+- Performing bias and variance analysis.
+- Implementing decision trees and ensemble learning methods.
+- Applying clustering and anomaly detection algorithms.
+- Building collaborative filtering recommender systems.
+- Implementing content-based filtering using neural networks.
+- Understanding reinforcement learning and Deep Q-learning.
+
+---
+
+## There are 3 Courses in this Specialization
+
+### COURSE 1
+
+### Supervised Machine Learning: Regression and Classification
+
+In the first course of the Machine Learning Specialization, I learned:
+
+- Linear regression
+- Multiple linear regression
 - Polynomial regression
+- Logistic regression
 - Gradient descent
 - Feature scaling
 - Regularization
-- Classification metrics
+- Classification
 - Model evaluation
 
-### 2. Advanced Learning Algorithms
+### COURSE 2
+
+### Advanced Learning Algorithms
+
+In the second course, I learned:
 
 - Neural networks
 - Forward propagation
 - Backpropagation
 - Activation functions
 - Multiclass classification
+- Softmax regression
 - Decision trees
 - Random forests
 - XGBoost
 - Bias and variance
 - Error analysis
-- Model improvement
 - Transfer learning
 
-### 3. Unsupervised Learning, Recommenders, and Reinforcement Learning
+### COURSE 3
+
+### Unsupervised Learning, Recommenders, Reinforcement Learning
+
+In the third course, I learned:
 
 - K-means clustering
 - Anomaly detection
@@ -61,34 +107,43 @@ This specialization provided both theoretical understanding and practical experi
 - Deep Q-learning
 - Experience replay
 
-## Technical Skills
+---
 
-| Category | Technologies and Concepts |
-|---|---|
-| Programming | Python |
-| Scientific Computing | NumPy, Matplotlib |
-| Machine Learning | Scikit-learn |
-| Deep Learning | TensorFlow, Keras |
-| Supervised Learning | Regression, classification, neural networks |
-| Tree-Based Models | Decision trees, random forests, XGBoost |
-| Unsupervised Learning | K-means clustering, anomaly detection |
-| Recommendation | Collaborative filtering, content-based filtering |
-| Reinforcement Learning | Q-learning, Deep Q-learning |
-| Development Practices | Model evaluation, error analysis, bias-variance diagnosis |
+## Instructors
 
-## Key Learning Outcomes
+### Andrew Ng
 
-- Built supervised learning models for regression and classification.
-- Developed neural networks using TensorFlow and Keras.
-- Applied regularization to reduce overfitting.
-- Evaluated models using training, cross-validation, and test sets.
-- Diagnosed high bias and high variance problems.
-- Implemented decision trees and ensemble learning methods.
-- Applied clustering and anomaly detection techniques.
-- Built recommender systems using collaborative filtering.
-- Implemented a deep reinforcement learning model using Q-learning concepts.
+Founder of DeepLearning.AI and Co-founder of Coursera
 
-## Tools Used
+### Eddy Shyu
 
-```text
-Python · NumPy · Matplotlib · Scikit-learn · TensorFlow · Keras · Jupyter Notebook
+Curriculum Architect and Product Lead
+
+### Aarti Bagul
+
+Curriculum Engineer
+
+### Geoff Ladwig
+
+Curriculum Engineer
+
+---
+
+## Tools and Technologies
+
+- Python
+- NumPy
+- Matplotlib
+- Scikit-learn
+- TensorFlow
+- Keras
+- Jupyter Notebook
+
+---
+
+## Author
+
+👤 **Bhavani Leela Sela**
+
+- GitHub: [BhavaniLeela](https://github.com/BhavaniLeela)
+- LinkedIn: [Bhavani Leela](https://www.linkedin.com/in/bhavanisela/)
