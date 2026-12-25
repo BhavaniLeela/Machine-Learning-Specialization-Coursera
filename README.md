@@ -1,24 +1,38 @@
+<div align="center">
+
 # Machine Learning Specialization
 
-## DeepLearning.AI and Stanford Online
+### DeepLearning.AI × Stanford Online
 
-Completed through [Coursera](https://www.coursera.org/specializations/machine-learning-introduction), taught by Andrew Ng.
+Completed through [Coursera](https://www.coursera.org/specializations/machine-learning-introduction)
 
-## Certificate
+<br>
 
-[View my Machine Learning Specialization certificate](Machine-Learning-Specialization-Certificate.pdf)
+<img src="assets/Machine-Learning-Specialization-Certificate.png" 
+     alt="Machine Learning Specialization Certificate" 
+     width="850">
+
+</div>
+
+---
+
+## About the Specialization
+
+The Machine Learning Specialization is a comprehensive foundation in modern machine learning, created by DeepLearning.AI and Stanford Online and taught by Andrew Ng.
+
+This specialization provided both theoretical understanding and practical experience in building, training, evaluating, and improving machine learning models using Python and industry-relevant tools.
 
 ## Courses Completed
 
 ### 1. Supervised Machine Learning: Regression and Classification
 
-- Linear regression
-- Multiple linear regression
+- Linear and multiple linear regression
 - Logistic regression
 - Polynomial regression
-- Regularization
-- Feature scaling
 - Gradient descent
+- Feature scaling
+- Regularization
+- Classification metrics
 - Model evaluation
 
 ### 2. Advanced Learning Algorithms
@@ -33,9 +47,10 @@ Completed through [Coursera](https://www.coursera.org/specializations/machine-le
 - XGBoost
 - Bias and variance
 - Error analysis
+- Model improvement
 - Transfer learning
 
-### 3. Unsupervised Learning, Recommenders, Reinforcement Learning
+### 3. Unsupervised Learning, Recommenders, and Reinforcement Learning
 
 - K-means clustering
 - Anomaly detection
@@ -46,24 +61,34 @@ Completed through [Coursera](https://www.coursera.org/specializations/machine-le
 - Deep Q-learning
 - Experience replay
 
-## Skills and Tools
+## Technical Skills
 
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- scikit-learn
-- TensorFlow
-- Keras
-- Jupyter Notebook
+| Category | Technologies and Concepts |
+|---|---|
+| Programming | Python |
+| Scientific Computing | NumPy, Matplotlib |
+| Machine Learning | Scikit-learn |
+| Deep Learning | TensorFlow, Keras |
+| Supervised Learning | Regression, classification, neural networks |
+| Tree-Based Models | Decision trees, random forests, XGBoost |
+| Unsupervised Learning | K-means clustering, anomaly detection |
+| Recommendation | Collaborative filtering, content-based filtering |
+| Reinforcement Learning | Q-learning, Deep Q-learning |
+| Development Practices | Model evaluation, error analysis, bias-variance diagnosis |
 
-## What I Learned
+## Key Learning Outcomes
 
-This specialization provided practical knowledge of supervised learning, neural networks, decision trees, unsupervised learning, recommender systems, and reinforcement learning. I also completed hands-on programming assignments using Python and popular machine learning libraries.
+- Built supervised learning models for regression and classification.
+- Developed neural networks using TensorFlow and Keras.
+- Applied regularization to reduce overfitting.
+- Evaluated models using training, cross-validation, and test sets.
+- Diagnosed high bias and high variance problems.
+- Implemented decision trees and ensemble learning methods.
+- Applied clustering and anomaly detection techniques.
+- Built recommender systems using collaborative filtering.
+- Implemented a deep reinforcement learning model using Q-learning concepts.
 
-## Author
+## Tools Used
 
-**Bhavani Leela Sela**
-
-- GitHub: [BhavaniLeela](https://github.com/BhavaniLeela)
-- LinkedIn: Add your LinkedIn profile link here
+```text
+Python · NumPy · Matplotlib · Scikit-learn · TensorFlow · Keras · Jupyter Notebook
