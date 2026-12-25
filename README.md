@@ -5,7 +5,7 @@
 ## Offered through [**Coursera**](https://www.coursera.org/specializations/machine-learning-introduction)
 
 ## My Specialization Certificate
-## My Specialization Certificate
+
 
 <div align="center">
 
