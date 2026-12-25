@@ -5,9 +5,15 @@
 ## Offered through [**Coursera**](https://www.coursera.org/specializations/machine-learning-introduction)
 
 ## My Specialization Certificate
+## My Specialization Certificate
 
-[View my Machine Learning Specialization Certificate](./Machine%20Learning.pdf)
+<div align="center">
 
+<img src="./Machine-Learning-Specialization-Certificate.jpg"
+     alt="Machine Learning Specialization Certificate"
+     width="900">
+
+</div>
 ---
 
 ## WHAT YOU WILL LEARN
